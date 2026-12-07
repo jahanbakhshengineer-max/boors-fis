@@ -11248,14 +11248,14 @@
         }
       ],
       "manual": {
-        "marketCap": 829830.863799,
-        "currentPrice": 1323,
+        "marketCap": 932070.040518,
+        "currentPrice": 1486,
         "dividendIncome": 1956,
         "bankInterest": 951,
         "otherOperatingIncome": 3,
         "otherNonOperatingIncome": 2358,
         "estimatedAnnualSalesOverride": 1673456,
-        "marketCapUpdatedAt": 1796144697403,
+        "marketCapUpdatedAt": 1796653862597,
         "sharesOutstanding": 627234213000
       },
       "rawSheets": {
@@ -18624,7 +18624,10 @@
           "sourceUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=8seBurp2PAOOObOOOTDx189Xllvw%3d%3d&rt=0&let=58&ct=0&ft=-1",
           "source": "codal-n30"
         }
-      }
+      },
+      "chartRangeFrom": 1404,
+      "chartRangeTo": 1405,
+      "chartRangeDefaultApplied": true
     },
     "شسپا": {
       "symbol": "شسپا",
@@ -19143,13 +19146,13 @@
         }
       ],
       "manual": {
-        "marketCap": 210504,
-        "currentPrice": 3759,
+        "marketCap": 219576,
+        "currentPrice": 3921,
         "dividendIncome": 2583,
         "bankInterest": 4,
         "otherOperatingIncome": 662,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697403,
+        "marketCapUpdatedAt": 1796653862597,
         "sharesOutstanding": 56000000000,
         "otherNonOperatingIncome": 323
       },
@@ -26684,14 +26687,14 @@
         }
       ],
       "manual": {
-        "marketCap": 12291.2,
-        "currentPrice": 7682,
+        "marketCap": 13030.4,
+        "currentPrice": 8144,
         "dividendIncome": 14,
         "bankInterest": 226,
         "otherOperatingIncome": 100,
         "otherNonOperatingIncome": null,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697403,
+        "marketCapUpdatedAt": 1796653862597,
         "sharesOutstanding": 1600000000
       },
       "rawSheets": {
@@ -32700,14 +32703,14 @@
         }
       ],
       "manual": {
-        "marketCap": 113850,
-        "currentPrice": 10350,
+        "marketCap": 126280,
+        "currentPrice": 11480,
         "dividendIncome": 0,
         "bankInterest": 1320,
         "otherOperatingIncome": 363,
         "otherNonOperatingIncome": -480,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697403,
+        "marketCapUpdatedAt": 1796653862597,
         "sharesOutstanding": 11000000000
       },
       "rawSheets": {
@@ -37414,14 +37417,14 @@
         }
       ],
       "manual": {
-        "marketCap": 40365.830674388,
-        "currentPrice": 1642,
+        "marketCap": 41767.080582086,
+        "currentPrice": 1699,
         "dividendIncome": 2,
         "bankInterest": 29,
         "otherOperatingIncome": 434,
         "otherNonOperatingIncome": 142,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697403,
+        "marketCapUpdatedAt": 1796653862597,
         "sharesOutstanding": 24583331714
       },
       "rawSheets": {
@@ -41333,15 +41336,15 @@
         }
       ],
       "manual": {
-        "marketCap": 184980,
+        "marketCap": 207210,
         "sharesOutstanding": 30000000000,
-        "currentPrice": 6166,
+        "currentPrice": 6907,
         "dividendIncome": 1200,
         "bankInterest": 242,
         "otherOperatingIncome": 10,
         "otherNonOperatingIncome": -1600,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697403
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -47650,15 +47653,15 @@
         }
       ],
       "manual": {
-        "marketCap": 22316.887758,
+        "marketCap": 24493.706314,
         "sharesOutstanding": 8995118000,
-        "currentPrice": 2481,
+        "currentPrice": 2723,
         "dividendIncome": 6,
         "bankInterest": 0,
         "otherOperatingIncome": null,
         "otherNonOperatingIncome": -10,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697403
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -49819,15 +49822,15 @@
         }
       ],
       "manual": {
-        "marketCap": 317020,
+        "marketCap": 355010,
         "sharesOutstanding": 655000000000,
-        "currentPrice": 484,
+        "currentPrice": 542,
         "dividendIncome": null,
         "bankInterest": 23,
         "otherOperatingIncome": 450,
         "otherNonOperatingIncome": 3380,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697403
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -53911,15 +53914,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 33210,
+        "marketCap": 34690,
         "sharesOutstanding": 1000000000,
-        "currentPrice": 33210,
+        "currentPrice": 34690,
         "dividendIncome": 15,
         "bankInterest": 317,
         "otherOperatingIncome": null,
         "otherNonOperatingIncome": null,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -57664,15 +57667,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 1155195,
+        "marketCap": 1159065,
         "sharesOutstanding": 1935000000000,
-        "currentPrice": 597,
+        "currentPrice": 599,
         "dividendIncome": 18566,
         "bankInterest": null,
         "otherOperatingIncome": 11530,
         "otherNonOperatingIncome": 3445,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -63847,15 +63850,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 7376.04938,
+        "marketCap": 7396.02514,
         "sharesOutstanding": 4993940000,
-        "currentPrice": 1477,
+        "currentPrice": 1481,
         "dividendIncome": null,
         "bankInterest": 18,
         "otherOperatingIncome": null,
         "otherNonOperatingIncome": null,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -68828,7 +68831,10 @@
             "salesRate": 0
           }
         }
-      }
+      },
+      "chartRangeFrom": 1404,
+      "chartRangeTo": 1405,
+      "chartRangeDefaultApplied": true
     },
     "شنفت": {
       "symbol": "شنفت",
@@ -69431,15 +69437,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 98020,
+        "marketCap": 109444.4,
         "sharesOutstanding": 33800000000,
-        "currentPrice": 2900,
+        "currentPrice": 3238,
         "dividendIncome": 2000,
         "bankInterest": 2,
         "otherOperatingIncome": 15,
         "otherNonOperatingIncome": 45,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -74746,15 +74752,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 3984480,
+        "marketCap": 4235040,
         "sharesOutstanding": 1440000000000,
-        "currentPrice": 2767,
+        "currentPrice": 2941,
         "dividendIncome": 33,
         "bankInterest": 843,
         "otherOperatingIncome": -12922,
         "otherNonOperatingIncome": 3934,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -78227,9 +78233,9 @@
       ],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 259920,
-        "marketCapUpdatedAt": 1796144697404,
-        "currentPrice": 456,
+        "marketCap": 275310,
+        "marketCapUpdatedAt": 1796653862597,
+        "currentPrice": 483,
         "portfolioMarketValue": 223829,
         "portfolioBookValue": 32298,
         "sharesOutstanding": 570000000000
@@ -80499,7 +80505,10 @@
           "useLinkedMetrics": true,
           "kind": "portfolio"
         }
-      ]
+      ],
+      "chartRangeFrom": 1404,
+      "chartRangeTo": 1405,
+      "chartRangeDefaultApplied": true
     },
     "شاملا": {
       "symbol": "شاملا",
@@ -80927,15 +80936,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 31580,
+        "marketCap": 32045,
         "sharesOutstanding": 5000000000,
-        "currentPrice": 6316,
+        "currentPrice": 6409,
         "dividendIncome": null,
         "bankInterest": null,
         "otherOperatingIncome": null,
         "otherNonOperatingIncome": null,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -84723,15 +84732,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 23540,
+        "marketCap": 26004,
         "sharesOutstanding": 1100000000,
-        "currentPrice": 21400,
+        "currentPrice": 23640,
         "dividendIncome": 97,
         "bankInterest": 555,
         "otherOperatingIncome": 154,
         "otherNonOperatingIncome": 0,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -88797,15 +88806,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 4411.2,
+        "marketCap": 4739.52,
         "sharesOutstanding": 960000000,
-        "currentPrice": 4595,
+        "currentPrice": 4937,
         "dividendIncome": null,
         "bankInterest": null,
         "otherOperatingIncome": null,
         "otherNonOperatingIncome": null,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -93331,15 +93340,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 2974.02,
+        "marketCap": 3333.89,
         "sharesOutstanding": 3395000000,
-        "currentPrice": 876,
+        "currentPrice": 982,
         "dividendIncome": 1,
         "bankInterest": 1,
         "otherOperatingIncome": 1,
         "otherNonOperatingIncome": null,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -97042,15 +97051,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 32181.3,
+        "marketCap": 35239.14,
         "sharesOutstanding": 2466000000,
-        "currentPrice": 13050,
+        "currentPrice": 14290,
         "dividendIncome": 8,
         "bankInterest": 184,
         "otherOperatingIncome": 207,
         "otherNonOperatingIncome": null,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -104491,15 +104500,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 3638.4846225,
+        "marketCap": 4085.514615,
         "sharesOutstanding": 18862025000,
-        "currentPrice": 192.9,
+        "currentPrice": 216.6,
         "dividendIncome": null,
         "bankInterest": null,
         "otherOperatingIncome": 28,
         "otherNonOperatingIncome": null,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -110170,15 +110179,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 176580,
+        "marketCap": 176472,
         "sharesOutstanding": 5400000000,
-        "currentPrice": 32700,
+        "currentPrice": 32680,
         "dividendIncome": 17414,
         "bankInterest": null,
         "otherOperatingIncome": 49,
         "otherNonOperatingIncome": 25,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -113895,15 +113904,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 212598,
+        "marketCap": 234315,
         "sharesOutstanding": 571500000000,
-        "currentPrice": 372,
+        "currentPrice": 410,
         "dividendIncome": 235,
         "bankInterest": 28,
         "otherOperatingIncome": null,
         "otherNonOperatingIncome": 4000,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "pl": {
@@ -117346,15 +117355,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 124740,
+        "marketCap": 138732,
         "sharesOutstanding": 44000000000,
-        "currentPrice": 2835,
+        "currentPrice": 3153,
         "dividendIncome": 398,
         "bankInterest": 30,
         "otherOperatingIncome": 48,
         "otherNonOperatingIncome": null,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862597
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -121893,10 +121902,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 2286,
-        "marketCap": 21476.97,
+        "currentPrice": 2807,
+        "marketCap": 26371.765,
         "sharesOutstanding": 9395000000,
-        "marketCapUpdatedAt": 1795112063502,
+        "marketCapUpdatedAt": 1796653862597,
         "dividendIncome": 50,
         "bankInterest": null,
         "otherOperatingIncome": 20,
@@ -126171,10 +126180,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1724,
-        "marketCap": 9654.4,
+        "currentPrice": 1701,
+        "marketCap": 9525.6,
         "sharesOutstanding": 5600000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": null,
         "otherOperatingIncome": 62,
@@ -135158,10 +135167,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 2307,
-        "marketCap": 23070,
+        "currentPrice": 2492,
+        "marketCap": 24920,
         "sharesOutstanding": 10000000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": null,
         "otherOperatingIncome": 6.2,
@@ -138828,10 +138837,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 3328,
-        "marketCap": 3927.04,
+        "currentPrice": 3649,
+        "marketCap": 4305.82,
         "sharesOutstanding": 1180000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": null,
         "otherOperatingIncome": 1.5,
@@ -142201,10 +142210,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 695,
-        "marketCap": 453487.5,
+        "currentPrice": 776,
+        "marketCap": 506340,
         "sharesOutstanding": 652500000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": null,
         "otherOperatingIncome": 3500,
@@ -146330,10 +146339,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 659,
-        "marketCap": 65438.7,
+        "currentPrice": 736,
+        "marketCap": 73084.8,
         "sharesOutstanding": 99300000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": 588,
         "bankInterest": 8,
         "otherOperatingIncome": -176,
@@ -150002,10 +150011,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 2224,
-        "marketCap": 38697.6,
+        "currentPrice": 2315,
+        "marketCap": 40281,
         "sharesOutstanding": 17400000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1404": {
@@ -153619,15 +153628,15 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "marketCap": 10424,
+        "marketCap": 11108,
         "sharesOutstanding": 2000000000,
-        "currentPrice": 5212,
+        "currentPrice": 5554,
         "dividendIncome": 397,
         "bankInterest": null,
         "otherOperatingIncome": null,
         "otherNonOperatingIncome": 123,
         "estimatedAnnualSalesOverride": null,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -157239,10 +157248,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 2467,
-        "marketCap": 156531.15,
+        "currentPrice": 2520,
+        "marketCap": 159894,
         "sharesOutstanding": 63450000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": 555,
         "bankInterest": 60,
         "otherOperatingIncome": 20,
@@ -162354,10 +162363,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 20530,
-        "marketCap": 123180,
+        "currentPrice": 19900,
+        "marketCap": 119400,
         "sharesOutstanding": 6000000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": 659,
         "bankInterest": 643,
         "otherOperatingIncome": 137,
@@ -168444,10 +168453,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 10047,
-        "marketCap": 20094,
+        "currentPrice": 11140,
+        "marketCap": 22280,
         "sharesOutstanding": 2000000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": 100,
         "otherOperatingIncome": null,
@@ -172021,10 +172030,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 3700,
-        "marketCap": 22940,
+        "currentPrice": 3413,
+        "marketCap": 21160.6,
         "sharesOutstanding": 6200000000,
-        "marketCapUpdatedAt": 1795863658817,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": 953,
         "bankInterest": 132,
         "otherOperatingIncome": 12,
@@ -175870,10 +175879,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1636,
-        "marketCap": 68712,
+        "currentPrice": 1809,
+        "marketCap": 75978,
         "sharesOutstanding": 42000000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": 9,
         "bankInterest": 90,
         "otherOperatingIncome": 400,
@@ -181059,10 +181068,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1569,
-        "marketCap": 65898,
+        "currentPrice": 1700,
+        "marketCap": 71400,
         "sharesOutstanding": 42000000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": 462,
         "bankInterest": null,
         "otherOperatingIncome": 1200,
@@ -185702,10 +185711,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 13390,
-        "marketCap": 53560,
+        "currentPrice": 15040,
+        "marketCap": 60160,
         "sharesOutstanding": 4000000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": 15,
         "otherOperatingIncome": 6,
@@ -189783,10 +189792,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1415,
-        "marketCap": 9759.3671529,
+        "currentPrice": 1439,
+        "marketCap": 9924.89705514,
         "sharesOutstanding": 6897079260,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1403": {
@@ -194637,10 +194646,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 12330,
-        "marketCap": 3699,
+        "currentPrice": 13300,
+        "marketCap": 3990,
         "sharesOutstanding": 300000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1403": {
@@ -199581,10 +199590,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 2169,
-        "marketCap": 5215.983003,
+        "currentPrice": 2366,
+        "marketCap": 5689.726042,
         "sharesOutstanding": 2404787000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1403": {
@@ -204780,10 +204789,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 2222,
-        "marketCap": 8088.148879778,
+        "currentPrice": 2446,
+        "marketCap": 8903.515823554,
         "sharesOutstanding": 3640030999,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": 8,
         "bankInterest": null,
         "otherOperatingIncome": null,
@@ -210201,10 +210210,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1011,
-        "marketCap": 12273.702771,
+        "currentPrice": 1131,
+        "marketCap": 13730.522091,
         "sharesOutstanding": 12140161000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "dividendPaste": {
@@ -215585,10 +215594,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1773,
-        "marketCap": 7623.9,
+        "currentPrice": 1872,
+        "marketCap": 8049.6,
         "sharesOutstanding": 4300000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1403": {
@@ -218897,7 +218906,10 @@
           "sourceUrl": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=5TlgN9ExNbIG72OV5uHCYg%3d%3d&rt=0&let=58&ct=0&ft=-1",
           "source": "codal-n30"
         }
-      }
+      },
+      "chartRangeFrom": 1404,
+      "chartRangeTo": 1405,
+      "chartRangeDefaultApplied": true
     },
     "پکرمان": {
       "symbol": "پکرمان",
@@ -219532,10 +219544,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1729,
-        "marketCap": 34049.197,
+        "currentPrice": 1919,
+        "marketCap": 37790.867,
         "sharesOutstanding": 19693000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": 507,
         "bankInterest": 1,
         "otherOperatingIncome": -148,
@@ -223215,7 +223227,7 @@
         "currentPrice": 603,
         "marketCap": 20302.303284,
         "sharesOutstanding": 33668828000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": 3,
         "bankInterest": 16,
         "otherOperatingIncome": 244,
@@ -231198,10 +231210,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 4672,
-        "marketCap": 37095.68,
+        "currentPrice": 5217,
+        "marketCap": 41422.98,
         "sharesOutstanding": 7940000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": 2,
         "otherOperatingIncome": null,
@@ -236145,10 +236157,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1961,
-        "marketCap": 19610,
+        "currentPrice": 2030,
+        "marketCap": 20300,
         "sharesOutstanding": 10000000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": 100,
         "otherOperatingIncome": 7,
@@ -240568,10 +240580,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1205,
-        "marketCap": 253050,
+        "currentPrice": 1280,
+        "marketCap": 268800,
         "sharesOutstanding": 210000000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": 203,
         "otherOperatingIncome": 500,
@@ -244487,10 +244499,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 3632,
-        "marketCap": 72640,
+        "currentPrice": 3874,
+        "marketCap": 77480,
         "sharesOutstanding": 20000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "subIndustries": [],
       "rawSheets": {
@@ -247143,10 +247155,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 2923,
-        "marketCap": 5010.424345104,
+        "currentPrice": 3277,
+        "marketCap": 5617.229072496,
         "sharesOutstanding": 1714137648,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1404": {
@@ -251251,10 +251263,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 3741,
-        "marketCap": 8026.53996,
+        "currentPrice": 4192,
+        "marketCap": 8994.18752,
         "sharesOutstanding": 2145560000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": null,
         "otherOperatingIncome": 60,
@@ -254490,10 +254502,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 2436,
-        "marketCap": 2716.14,
+        "currentPrice": 2740,
+        "marketCap": 3055.1,
         "sharesOutstanding": 1115000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1404": {
@@ -258023,10 +258035,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 683,
-        "marketCap": 6186.467090115,
+        "currentPrice": 691,
+        "marketCap": 6258.929369355,
         "sharesOutstanding": 9057784905,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1404": {
@@ -261602,10 +261614,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 520,
-        "marketCap": 72592,
+        "currentPrice": 584,
+        "marketCap": 81526.4,
         "sharesOutstanding": 139600000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1404": {
@@ -265317,10 +265329,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 851,
-        "marketCap": 51911,
+        "currentPrice": 956,
+        "marketCap": 58316,
         "sharesOutstanding": 61000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1404": {
@@ -269665,10 +269677,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 728,
-        "marketCap": 91000,
+        "currentPrice": 720,
+        "marketCap": 90000,
         "sharesOutstanding": 125000000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": 1070,
         "bankInterest": 70,
         "otherOperatingIncome": 179,
@@ -277490,10 +277502,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1282,
-        "marketCap": 7170.867,
+        "currentPrice": 1438,
+        "marketCap": 8043.453,
         "sharesOutstanding": 5593500000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1403": {
@@ -283973,10 +283985,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 2232,
-        "marketCap": 4464,
+        "currentPrice": 2509,
+        "marketCap": 5018,
         "sharesOutstanding": 2000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1404": {
@@ -291939,10 +291951,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1425,
-        "marketCap": 9098.8074,
+        "currentPrice": 1602,
+        "marketCap": 10228.975056,
         "sharesOutstanding": 6385128000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": 356,
         "bankInterest": null,
         "otherOperatingIncome": 58,
@@ -299311,10 +299323,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1032,
-        "marketCap": 22704,
+        "currentPrice": 1047,
+        "marketCap": 23034,
         "sharesOutstanding": 22000000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": 560,
         "bankInterest": null,
         "otherOperatingIncome": null,
@@ -301782,10 +301794,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 3168,
-        "marketCap": 6019.2,
+        "currentPrice": 3421,
+        "marketCap": 6499.9,
         "sharesOutstanding": 1900000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": 25,
         "otherOperatingIncome": null,
@@ -303942,10 +303954,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1691,
-        "marketCap": 25365,
+        "currentPrice": 1690,
+        "marketCap": 25350,
         "sharesOutstanding": 15000000000,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": null,
         "otherOperatingIncome": 20,
@@ -306138,10 +306150,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 634,
-        "marketCap": 78933,
+        "currentPrice": 666,
+        "marketCap": 82917,
         "sharesOutstanding": 124500000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1403": {
@@ -310568,10 +310580,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 1814,
-        "marketCap": 3628,
+        "currentPrice": 1933,
+        "marketCap": 3866,
         "sharesOutstanding": 2000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1403": {
@@ -314305,10 +314317,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 30250,
-        "marketCap": 6050,
+        "currentPrice": 32700,
+        "marketCap": 6540,
         "sharesOutstanding": 200000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "monthlySalesYTD": {
         "1403": {
@@ -317574,10 +317586,10 @@
       },
       "dividendHistory": [],
       "manual": {
-        "currentPrice": 1873,
-        "marketCap": 4495.2,
+        "currentPrice": 2005,
+        "marketCap": 4812,
         "sharesOutstanding": 2400000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "pl": {
@@ -321236,10 +321248,10 @@
         }
       ],
       "manual": {
-        "currentPrice": 19440,
-        "marketCap": 14167.65816,
+        "currentPrice": 21810,
+        "marketCap": 15894.88809,
         "sharesOutstanding": 728789000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "pl": {
@@ -327466,10 +327478,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 71720.9,
-        "marketCap": 422794.7055,
+        "currentPrice": 70288.9,
+        "marketCap": 414353.0655,
         "sharesOutstanding": 5895000000,
-        "marketCapUpdatedAt": 1796012019868
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": [],
       "dividendHistory": [],
@@ -327511,10 +327523,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 9564.4,
-        "marketCap": 33475.4,
+        "currentPrice": 9418.6,
+        "marketCap": 32965.1,
         "sharesOutstanding": 3500000000,
-        "marketCapUpdatedAt": 1796012019868
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": [],
       "dividendHistory": [],
@@ -327556,10 +327568,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 18428.3,
-        "marketCap": 156640.55,
+        "currentPrice": 18134.6,
+        "marketCap": 154144.1,
         "sharesOutstanding": 8500000000,
-        "marketCapUpdatedAt": 1796012019868
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": [],
       "dividendHistory": [],
@@ -327601,10 +327613,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 1110.3,
-        "marketCap": 7772.1,
+        "currentPrice": 1071.1,
+        "marketCap": 7497.7,
         "sharesOutstanding": 7000000000,
-        "marketCapUpdatedAt": 1796012019868
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": [],
       "dividendHistory": [],
@@ -327646,10 +327658,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 1154.6,
-        "marketCap": 7504.9,
+        "currentPrice": 1118.5,
+        "marketCap": 7270.25,
         "sharesOutstanding": 6500000000,
-        "marketCapUpdatedAt": 1796012019868
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": [],
       "dividendHistory": [],
@@ -327691,10 +327703,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 1200.5,
-        "marketCap": 9604,
+        "currentPrice": 1163.6,
+        "marketCap": 9308.8,
         "sharesOutstanding": 8000000000,
-        "marketCapUpdatedAt": 1796012019868
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": [],
       "dividendHistory": [],
@@ -327787,10 +327799,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 3744,
-        "marketCap": 357552,
+        "currentPrice": 4136,
+        "marketCap": 394988,
         "sharesOutstanding": 95500000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "holding-bs": {
@@ -331483,10 +331495,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 5802.2,
-        "marketCap": 11604.4,
+        "currentPrice": 6356.7,
+        "marketCap": 12713.4,
         "sharesOutstanding": 2000000000,
-        "marketCapUpdatedAt": 1796012019868
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": [],
       "dividendHistory": [],
@@ -331576,10 +331588,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 3154,
-        "marketCap": 946200,
+        "currentPrice": 3125,
+        "marketCap": 937500,
         "sharesOutstanding": 300000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "holding-pl": {
@@ -334388,10 +334400,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 1160,
-        "marketCap": 134560,
+        "currentPrice": 1153,
+        "marketCap": 133748,
         "sharesOutstanding": 116000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "holding-pl": {
@@ -337071,10 +337083,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 1158,
-        "marketCap": 133170,
+        "currentPrice": 1291,
+        "marketCap": 148465,
         "sharesOutstanding": 115000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "holding-pl": {
@@ -341431,10 +341443,10 @@
         }
       },
       "manual": {
-        "currentPrice": 8658,
-        "marketCap": 103896,
+        "currentPrice": 9740,
+        "marketCap": 116880,
         "sharesOutstanding": 12000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -350401,10 +350413,10 @@
         }
       },
       "manual": {
-        "currentPrice": 2662,
-        "marketCap": 25555.35664539,
+        "currentPrice": 2924,
+        "marketCap": 28070.57206278,
         "sharesOutstanding": 9600058845,
-        "marketCapUpdatedAt": 1796144697404,
+        "marketCapUpdatedAt": 1796653862598,
         "dividendIncome": null,
         "bankInterest": 664,
         "otherOperatingIncome": 5,
@@ -354478,10 +354490,10 @@
         }
       },
       "manual": {
-        "currentPrice": 44640,
-        "marketCap": 26784,
+        "currentPrice": 45960,
+        "marketCap": 27576,
         "sharesOutstanding": 600000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -358856,10 +358868,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1724,
-        "marketCap": 7240.8,
+        "currentPrice": 1892,
+        "marketCap": 7946.4,
         "sharesOutstanding": 4200000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -364187,10 +364199,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 390,
-        "marketCap": 638045.24784,
+        "currentPrice": 431,
+        "marketCap": 705121.799536,
         "sharesOutstanding": 1636013456000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "pl": {
@@ -366263,10 +366275,10 @@
         }
       },
       "manual": {
-        "currentPrice": 2981,
-        "marketCap": 27443.086,
+        "currentPrice": 3188,
+        "marketCap": 29348.728,
         "sharesOutstanding": 9206000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -369966,10 +369978,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1473,
-        "marketCap": 3940.708062,
+        "currentPrice": 1560,
+        "marketCap": 4173.45864,
         "sharesOutstanding": 2675294000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -373753,10 +373765,10 @@
         }
       },
       "manual": {
-        "currentPrice": 9155,
-        "marketCap": 22429.75,
+        "currentPrice": 9394,
+        "marketCap": 23015.3,
         "sharesOutstanding": 2450000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -377057,10 +377069,10 @@
         }
       },
       "manual": {
-        "currentPrice": 10350,
-        "marketCap": 18630,
+        "currentPrice": 11490,
+        "marketCap": 20682,
         "sharesOutstanding": 1800000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -381430,10 +381442,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1627,
-        "marketCap": 4589.09993,
+        "currentPrice": 1829,
+        "marketCap": 5158.85911,
         "sharesOutstanding": 2820590000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -385172,10 +385184,10 @@
         }
       },
       "manual": {
-        "currentPrice": 3837,
-        "marketCap": 53718,
+        "currentPrice": 3754,
+        "marketCap": 52556,
         "sharesOutstanding": 14000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -388350,10 +388362,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1910,
-        "marketCap": 3476.2,
+        "currentPrice": 1946,
+        "marketCap": 3541.72,
         "sharesOutstanding": 1820000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -392231,10 +392243,10 @@
         }
       },
       "manual": {
-        "currentPrice": 5488,
-        "marketCap": 4939.2,
+        "currentPrice": 5640,
+        "marketCap": 5076,
         "sharesOutstanding": 900000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -395784,10 +395796,10 @@
         }
       },
       "manual": {
-        "currentPrice": 5085,
-        "marketCap": 9165.204,
+        "currentPrice": 5233,
+        "marketCap": 9431.9592,
         "sharesOutstanding": 1802400000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -399023,10 +399035,10 @@
         }
       },
       "manual": {
-        "currentPrice": 2536,
-        "marketCap": 142016,
+        "currentPrice": 2619,
+        "marketCap": 146664,
         "sharesOutstanding": 56000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "pl": {
@@ -403060,10 +403072,10 @@
         }
       },
       "manual": {
-        "currentPrice": 56390,
-        "marketCap": 2819.5,
+        "currentPrice": 63450,
+        "marketCap": 3172.5,
         "sharesOutstanding": 50000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -403834,10 +403846,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1057,
-        "marketCap": 10570,
+        "currentPrice": 1105,
+        "marketCap": 11050,
         "sharesOutstanding": 10000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "pl": {
@@ -407615,10 +407627,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1078,
-        "marketCap": 55840.4,
+        "currentPrice": 1142,
+        "marketCap": 59155.6,
         "sharesOutstanding": 51800000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -411617,10 +411629,10 @@
         }
       },
       "manual": {
-        "currentPrice": 413,
-        "marketCap": 2065,
+        "currentPrice": 451,
+        "marketCap": 2255,
         "sharesOutstanding": 5000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -415805,10 +415817,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1530,
-        "marketCap": 83283.4845,
+        "currentPrice": 1629,
+        "marketCap": 88672.41585,
         "sharesOutstanding": 54433650000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "pl": {
@@ -419479,10 +419491,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1326,
-        "marketCap": 12066.6,
-        "sharesOutstanding": 9100000000,
-        "marketCapUpdatedAt": 1795112063502
+        "currentPrice": 849,
+        "marketCap": 14433,
+        "sharesOutstanding": 17000000000,
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -423782,10 +423794,10 @@
         }
       },
       "manual": {
-        "currentPrice": 53340,
-        "marketCap": 106680,
+        "currentPrice": 57230,
+        "marketCap": 114460,
         "sharesOutstanding": 2000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -427819,10 +427831,10 @@
         }
       },
       "manual": {
-        "currentPrice": 3412,
-        "marketCap": 221780,
+        "currentPrice": 3838,
+        "marketCap": 249470,
         "sharesOutstanding": 65000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -431822,10 +431834,10 @@
         }
       },
       "manual": {
-        "currentPrice": 10709,
-        "marketCap": 192762,
+        "currentPrice": 11980,
+        "marketCap": 215640,
         "sharesOutstanding": 18000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -435765,10 +435777,10 @@
         }
       },
       "manual": {
-        "currentPrice": 4766,
-        "marketCap": 81022,
+        "currentPrice": 5178,
+        "marketCap": 88026,
         "sharesOutstanding": 17000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -439923,10 +439935,10 @@
         }
       },
       "manual": {
-        "currentPrice": 4707,
-        "marketCap": 451872,
+        "currentPrice": 5122,
+        "marketCap": 491712,
         "sharesOutstanding": 96000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -443757,10 +443769,10 @@
         }
       },
       "manual": {
-        "currentPrice": 7804,
-        "marketCap": 268292.1552,
+        "currentPrice": 8636,
+        "marketCap": 296895.3168,
         "sharesOutstanding": 34378800000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -447150,10 +447162,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1987,
-        "marketCap": 67558,
+        "currentPrice": 2235,
+        "marketCap": 75990,
         "sharesOutstanding": 34000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -450942,10 +450954,10 @@
         }
       },
       "manual": {
-        "currentPrice": 491,
-        "marketCap": 268110.096655772,
+        "currentPrice": 520,
+        "marketCap": 283945.51987984,
         "sharesOutstanding": 546049076692,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -455283,10 +455295,10 @@
         }
       },
       "manual": {
-        "currentPrice": 296,
-        "marketCap": 12131.402885864,
+        "currentPrice": 321,
+        "marketCap": 13156.014616089,
         "sharesOutstanding": 40984469209,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -456205,10 +456217,10 @@
         }
       },
       "manual": {
-        "currentPrice": 6456,
-        "marketCap": 129701.04,
+        "currentPrice": 7110,
+        "marketCap": 142839.9,
         "sharesOutstanding": 20090000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -460633,10 +460645,10 @@
         }
       },
       "manual": {
-        "currentPrice": 2388,
-        "marketCap": 16119,
+        "currentPrice": 2207,
+        "marketCap": 14897.25,
         "sharesOutstanding": 6750000000,
-        "marketCapUpdatedAt": 1795951600857
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -467130,10 +467142,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1735,
-        "marketCap": 12145,
+        "currentPrice": 1769,
+        "marketCap": 12383,
         "sharesOutstanding": 7000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -470792,10 +470804,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1077,
-        "marketCap": 25578.75,
+        "currentPrice": 1146,
+        "marketCap": 27217.5,
         "sharesOutstanding": 23750000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -474035,10 +474047,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1586,
-        "marketCap": 31720,
+        "currentPrice": 1548,
+        "marketCap": 30960,
         "sharesOutstanding": 20000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -477191,10 +477203,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1083,
-        "marketCap": 7981.71,
+        "currentPrice": 1217,
+        "marketCap": 8969.29,
         "sharesOutstanding": 7370000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -483627,10 +483639,10 @@
         }
       },
       "manual": {
-        "currentPrice": 1592,
-        "marketCap": 10086.912,
+        "currentPrice": 1619,
+        "marketCap": 10257.984,
         "sharesOutstanding": 6336000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -490947,10 +490959,10 @@
         }
       },
       "manual": {
-        "currentPrice": 574,
-        "marketCap": 28700,
+        "currentPrice": 644,
+        "marketCap": 32200,
         "sharesOutstanding": 50000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -494558,10 +494570,10 @@
         }
       },
       "manual": {
-        "currentPrice": 432,
-        "marketCap": 105840,
+        "currentPrice": 477,
+        "marketCap": 116865,
         "sharesOutstanding": 245000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -498969,10 +498981,10 @@
         }
       },
       "manual": {
-        "currentPrice": 11450,
-        "marketCap": 14885,
+        "currentPrice": 12870,
+        "marketCap": 16731,
         "sharesOutstanding": 1300000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -504805,10 +504817,10 @@
       "monthlySalesSplit": [],
       "monthlySalesYTD": [],
       "manual": {
-        "currentPrice": 7421,
-        "marketCap": 62336.4,
+        "currentPrice": 7429,
+        "marketCap": 62403.6,
         "sharesOutstanding": 8400000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "pl": {
@@ -506087,10 +506099,10 @@
         }
       },
       "manual": {
-        "currentPrice": 992,
-        "marketCap": 30702.4,
+        "currentPrice": 1100,
+        "marketCap": 34045,
         "sharesOutstanding": 30950000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -509708,10 +509720,10 @@
         }
       },
       "manual": {
-        "currentPrice": 13690,
-        "marketCap": 82140,
+        "currentPrice": 15260,
+        "marketCap": 91560,
         "sharesOutstanding": 6000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -512864,10 +512876,10 @@
         }
       },
       "manual": {
-        "currentPrice": 7462,
-        "marketCap": 89544,
+        "currentPrice": 7752,
+        "marketCap": 93024,
         "sharesOutstanding": 12000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "rawSheets": {
         "monthlyActivity": {
@@ -516938,10 +516950,10 @@
       "subsidiaries": [],
       "unlistedHoldings": [],
       "manual": {
-        "currentPrice": 2391,
-        "marketCap": 11955,
+        "currentPrice": 2592,
+        "marketCap": 12960,
         "sharesOutstanding": 5000000000,
-        "marketCapUpdatedAt": 1796144697404
+        "marketCapUpdatedAt": 1796653862598
       },
       "name": "",
       "industry": "سیمان",
@@ -526743,6 +526755,75 @@
         },
         "useLinkedMetrics": false
       }
+    },
+    "تيپيکو": {
+      "symbol": "تيپيکو",
+      "periods": [],
+      "monthlySales": {},
+      "monthlySalesSplit": {},
+      "monthlySalesYTD": {},
+      "dividendHistory": [],
+      "subsidiaries": [],
+      "unlistedHoldings": [],
+      "manual": {},
+      "name": "سرمايه گذاري داروئي تامين",
+      "industry": "هلدینگ و شرکت‌های سرمایه‌گذاری",
+      "isHolding": true,
+      "subIndustries": [],
+      "productsManual": [],
+      "fiscalYear": 1405,
+      "fiscalYearEndMonth": 2,
+      "fiscalYearEndDay": 31,
+      "businessType": "holding",
+      "commodityType": null,
+      "commodityOtherName": "",
+      "tsetmcInsCode": ""
+    },
+    "وغدير": {
+      "symbol": "وغدير",
+      "periods": [],
+      "monthlySales": {},
+      "monthlySalesSplit": {},
+      "monthlySalesYTD": {},
+      "dividendHistory": [],
+      "subsidiaries": [],
+      "unlistedHoldings": [],
+      "manual": {},
+      "name": "سرمايه گذاري غدير",
+      "industry": "هلدینگ و شرکت‌های سرمایه‌گذاری",
+      "isHolding": true,
+      "subIndustries": [],
+      "productsManual": [],
+      "fiscalYear": 1405,
+      "fiscalYearEndMonth": 9,
+      "fiscalYearEndDay": 30,
+      "businessType": "holding",
+      "commodityType": null,
+      "commodityOtherName": "",
+      "tsetmcInsCode": ""
+    },
+    "شتبريز": {
+      "symbol": "شتبريز",
+      "periods": [],
+      "monthlySales": {},
+      "monthlySalesSplit": {},
+      "monthlySalesYTD": {},
+      "dividendHistory": [],
+      "subsidiaries": [],
+      "unlistedHoldings": [],
+      "manual": {},
+      "name": "پتروشيمي تبريز",
+      "industry": "پتروشیمی",
+      "isHolding": false,
+      "subIndustries": [],
+      "productsManual": [],
+      "fiscalYear": 1405,
+      "fiscalYearEndMonth": 12,
+      "fiscalYearEndDay": 29,
+      "businessType": "manufacturing",
+      "commodityType": null,
+      "commodityOtherName": "",
+      "tsetmcInsCode": ""
     }
   },
   "formulas": [
@@ -526959,19 +527040,19 @@
     {
       "id": "5zexhuj9",
       "symbol": "شپنا",
-      "quantity": 70000,
-      "avgBuyPrice": 930
+      "quantity": 70800,
+      "avgBuyPrice": 935
     },
     {
       "id": "ie3hg8fe",
       "symbol": "فباهنر",
-      "quantity": 25475,
-      "avgBuyPrice": 632
+      "quantity": 29175,
+      "avgBuyPrice": 748
     },
     {
       "id": "kvjdjlkc",
       "symbol": "سفانو",
-      "quantity": 6800,
+      "quantity": 3300,
       "avgBuyPrice": 5480
     },
     {
@@ -526989,8 +527070,8 @@
     {
       "id": "28lbjga4",
       "symbol": "ساروم",
-      "quantity": 638,
-      "avgBuyPrice": 18739
+      "quantity": 1468,
+      "avgBuyPrice": 25020
     },
     {
       "id": "ltv3z8mr",
@@ -527001,14 +527082,14 @@
     {
       "id": "qf1e2q9g",
       "symbol": "شنفت",
-      "quantity": 2310,
-      "avgBuyPrice": 875
+      "quantity": 4510,
+      "avgBuyPrice": 1640
     },
     {
       "id": "z5ob0fvv",
       "symbol": "فملی",
-      "quantity": 4938,
-      "avgBuyPrice": 1044
+      "quantity": 15628,
+      "avgBuyPrice": 2218
     },
     {
       "id": "ozgui0rt",
@@ -527019,8 +527100,8 @@
     {
       "id": "iyqhroy3",
       "symbol": "تلیسه",
-      "quantity": 17000,
-      "avgBuyPrice": 880
+      "quantity": 33500,
+      "avgBuyPrice": 1060
     },
     {
       "id": "sc8i1ck0",
@@ -527031,8 +527112,8 @@
     {
       "id": "y6pmjaht",
       "symbol": "فزر",
-      "quantity": 213,
-      "avgBuyPrice": 10761
+      "quantity": 263,
+      "avgBuyPrice": 14713
     },
     {
       "id": "bq7fetj0",
@@ -527073,14 +527154,14 @@
     {
       "id": "oayxb7ia",
       "symbol": "ومعادن",
-      "quantity": 121500,
-      "avgBuyPrice": 335
+      "quantity": 138800,
+      "avgBuyPrice": 330
     },
     {
       "id": "0gzp1o37",
       "symbol": "تاصیکو",
-      "quantity": 5500,
-      "avgBuyPrice": 2019
+      "quantity": 7450,
+      "avgBuyPrice": 2423
     },
     {
       "id": "nxfzdi2e",
@@ -527115,14 +527196,14 @@
     {
       "id": "bv9tnyu7",
       "symbol": "پاسا",
-      "quantity": 4000,
-      "avgBuyPrice": 1003
+      "quantity": 6850,
+      "avgBuyPrice": 1200
     },
     {
       "id": "0jyfu48d",
       "symbol": "کاسپین",
-      "quantity": 3700,
-      "avgBuyPrice": 4171
+      "quantity": 6350,
+      "avgBuyPrice": 4208
     },
     {
       "id": "42iqs0wl",
@@ -527133,14 +527214,14 @@
     {
       "id": "cox4ae9e",
       "symbol": "پیزد",
-      "quantity": 1200,
-      "avgBuyPrice": 1506
+      "quantity": 1500,
+      "avgBuyPrice": 1574
     },
     {
       "id": "77ux81k8",
       "symbol": "تاپيکو",
-      "quantity": 5450,
-      "avgBuyPrice": 4498
+      "quantity": 11600,
+      "avgBuyPrice": 4479
     },
     {
       "id": "bfq93bk0",
@@ -527159,6 +527240,46 @@
       "symbol": "شبصیر",
       "quantity": 600,
       "avgBuyPrice": 1986
+    },
+    {
+      "id": "43lez88o",
+      "symbol": "زبینا",
+      "quantity": 4500,
+      "avgBuyPrice": 1962,
+      "stopLossPrice": null,
+      "avgDailyValue": null
+    },
+    {
+      "id": "4b6qcu5l",
+      "symbol": "تيپيکو",
+      "quantity": 1500,
+      "avgBuyPrice": 3070,
+      "stopLossPrice": null,
+      "avgDailyValue": null
+    },
+    {
+      "id": "1y1wciqx",
+      "symbol": "تاديکو",
+      "quantity": 4647,
+      "avgBuyPrice": 882,
+      "stopLossPrice": null,
+      "avgDailyValue": null
+    },
+    {
+      "id": "ktfjbwvc",
+      "symbol": "وغدير",
+      "quantity": 1200,
+      "avgBuyPrice": 3027,
+      "stopLossPrice": null,
+      "avgDailyValue": null
+    },
+    {
+      "id": "9xdyl0du",
+      "symbol": "شتبريز",
+      "quantity": 133,
+      "avgBuyPrice": 6582,
+      "stopLossPrice": null,
+      "avgDailyValue": null
     }
   ],
   "goldMarket": {
