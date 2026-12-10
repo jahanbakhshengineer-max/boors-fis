@@ -4,7 +4,7 @@
   "encoding": "gzip+utf-8",
   "originalPath": "data/backup.json",
   "compressedPath": "data/backup.json.gz",
-  "compressedBytes": 4571445,
-  "originalBytes": 35681729,
-  "updatedAt": "2026-12-10T12:59:39.438Z"
+  "compressedBytes": 4581302,
+  "originalBytes": 35809433,
+  "updatedAt": "2026-12-10T13:07:26.976Z"
 }
