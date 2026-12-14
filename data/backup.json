@@ -1,10 +1,11 @@
 {
-  "_format": "BOURS_GITHUB_GZIP_BACKUP_V1",
-  "version": 1,
+  "_format": "BOURS_GITHUB_GZIP_BACKUP_V2",
+  "version": 2,
+  "backupFormat": "BOURS_GITHUB_WORKSPACE_BACKUP_V2",
   "encoding": "gzip+utf-8",
   "originalPath": "data/backup.json",
   "compressedPath": "data/backup.json.gz",
-  "compressedBytes": 4216635,
-  "originalBytes": 30969050,
-  "updatedAt": "2026-12-14T05:52:14.723Z"
+  "compressedBytes": 4906410,
+  "originalBytes": 34937545,
+  "updatedAt": "2026-12-14T06:17:53.575Z"
 }
